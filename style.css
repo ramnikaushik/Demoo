@@ -1,0 +1,44 @@
+/* ul li {
+    color:green;
+    font-style:italic;
+    list-style-type:square;
+} */
+
+
+
+ /* table, th, td {
+    border:1px solid black;
+    border-collapse:collapse;
+    text-align: center;
+ }
+ th {
+    background-color: #f2f2f2;
+ } */
+
+
+ 
+ ol {
+    list-style-type: upper-roman;
+    font-style: oblique;
+    font-weight: bold;
+ }
+ ul > li {
+    background-color: lightyellow;
+    width:15%;
+ }
+ table,th,td {
+    border-collapse: collapse;
+ }
+ th {
+    color:white;
+    background-color: #4CAF50;
+ }
+ td {
+    text-align:center;
+ }
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+#h {
+    width:20%;
+}
